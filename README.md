@@ -1,23 +1,25 @@
 ## Hi, I'm Imane
 
-I'm a web developer at Digital Nova in Casablanca. I'm also doing a
-professional bachelor's in cybersecurity, cloud & AI at ENSAM, so lately
-I've been splitting my time between building sites and breaking them.
+I'm a web developer at Digital Nova in Casablanca. Day to day I mostly
+work with Next.js, and I use Flutter when a project needs a mobile app.
 
-I came into this through Lions Geek in 2024, then the Geeks Institute
-bootcamp in 2025. Most of what I build now is React on the front and
-Laravel or Supabase on the back.
+I'm also doing a professional bachelor's in cybersecurity, cloud & AI at
+ENSAM Casablanca, so I spend part of my time learning how things break,
+not just how to build them.
 
-**Some things I've made**
+I got into this through Lions Geek in 2024, then did the full-stack
+bootcamp at Geeks Institute in 2025.
 
-- **[Fashee](link)** – a fashion store with [cart / filters / payments?].
-  Built with [stack]. The tricky part was [one honest sentence].
-- **[Imane Magada](link)** – a site for a client who [what they do].
-  My first real client project.
-- **[Yummy](link)** – a restaurant site where people can book a table.
-  [Stack].
+### What I work with
 
-**Tools I use:** HTML, CSS/Sass, Tailwind, Bootstrap, JavaScript, React,
-Laravel, MySQL, Supabase
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,flutter,dart,js,tailwind,sass,bootstrap,html,css,laravel,mysql,supabase&perline=13" />
+</p>
 
-Currently learning: [something real – Docker? pentesting basics?]
+### Some things I've built
+
+- **[Fashee](https://fashee.netlify.app/)** – an online fashion store
+- **[Imane Magada](https://imanemagada.netlify.app/)** – a personal website for a client
+- **[Yummy](https://yummyprj.netlify.app/)** – a restaurant site with a menu, events and table booking
+
+More in my repos below.
