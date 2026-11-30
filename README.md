@@ -1,28 +1,23 @@
-# Hi, I'm Imane El Ouannane 👋
+## Hi, I'm Imane
 
-Full-stack web developer based in **Casablanca, Morocco** 🇲🇦  
-I turn ideas into responsive, user-friendly websites, with a focus on clean code and sleek design.
+I'm a web developer at Digital Nova in Casablanca. I'm also doing a
+professional bachelor's in cybersecurity, cloud & AI at ENSAM, so lately
+I've been splitting my time between building sites and breaking them.
 
-- 💼 Web Developer at **Digital Nova**
-- 🎓 Studying for a Professional Bachelor's in **Cybersecurity, Cloud Computing & AI** at **ENSAM Casablanca**
-- 🤖 I use AI tools like Claude to build faster
+I came into this through Lions Geek in 2024, then the Geeks Institute
+bootcamp in 2025. Most of what I build now is React on the front and
+Laravel or Supabase on the back.
 
-### 🛠️ Tech stack
-![Tech stack](https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,react,laravel,mysql,supabase,github,notion)
+**Some things I've made**
 
-### 🚀 Featured projects
-| Project | Description|
-|---|---|
-| [**Fashee**](https://fashee.netlify.app/) | Fashion e-commerce website |
-| [**Imane Magada**](https://imanemagada.netlify.app/) | Personal website built for a client |
-| [**Yummy**](https://yummyprj.netlify.app/) | Restaurant website with menu, events and table booking |
+- **[Fashee](link)** – a fashion store with [cart / filters / payments?].
+  Built with [stack]. The tricky part was [one honest sentence].
+- **[Imane Magada](link)** – a site for a client who [what they do].
+  My first real client project.
+- **[Yummy](link)** – a restaurant site where people can book a table.
+  [Stack].
 
-### 💼 Experience
-| When | What |
-|---|---|
-| Oct 2025 – now | Web Developer · Digital Nova |
-| May – Oct 2025 | Full-stack web development bootcamp · Geeks Institute |
-| May – Nov 2024 | 6-month web development training · Lions Geek |
+**Tools I use:** HTML, CSS/Sass, Tailwind, Bootstrap, JavaScript, React,
+Laravel, MySQL, Supabase
 
-### 📫 Let's connect
-[🌐 Portfolio](https://elouannaneimane.netlify.app/) · [💼 LinkedIn](https://www.linkedin.com/in/imane-el-ouannane) · [✉️ Email](mailto:imaneelouannane@gmail.com)
+Currently learning: [something real – Docker? pentesting basics?]
